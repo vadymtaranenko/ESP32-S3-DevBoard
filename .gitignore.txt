@@ -1,0 +1,9 @@
+*-backups/
+*_autosave-*
+*.bak
+*.bck
+*.tmp
+*~
+_saved_*
+*.kicad_prl
+*.lck

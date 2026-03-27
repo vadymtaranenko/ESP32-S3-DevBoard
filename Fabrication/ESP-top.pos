@@ -1,0 +1,52 @@
+### Footprint positions - created on 2026-03-27T19:09:22+0100 ###
+### Printed by KiCad version 9.0.6
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                          Package                                        PosX       PosY       Rot  Side
+C1        4.7u                         C_0603_1608Metric                           78.4740   -66.3030    0.0000  top
+C2        10u                          C_0603_1608Metric                           88.3640   -97.1730  -90.0000  top
+C3        100n                         C_0603_1608Metric                           78.0740  -102.2030   90.0000  top
+C5        100n                         C_0603_1608Metric                           82.6008   -61.4934  -90.0000  top
+C6        100n                         C_0603_1608Metric                          101.8740  -107.5030  -90.0000  top
+C7        4.7u                         C_0603_1608Metric                           85.9740  -106.0030   90.0000  top
+C8        10u                          C_0603_1608Metric                           80.4790  -102.9830    0.0000  top
+C9        100n                         C_0603_1608Metric                           74.7740   -62.6030  -90.0000  top
+C10       4.7u                         C_0603_1608Metric                          100.2740  -107.5030  -90.0000  top
+C11       100n                         C_0603_1608Metric                          109.6440  -102.8130  180.0000  top
+C16       100n                         C_0603_1608Metric                          100.2740   -83.7030    0.0000  top
+D1        RED                          LED_0603_1608Metric                         89.8740   -85.8155   90.0000  top
+D2        RED                          LED_0603_1608Metric                         92.3740   -85.8030   90.0000  top
+D3        RED                          LED_0603_1608Metric                        101.1740   -98.4155  -90.0000  top
+D4        RED                          LED_0603_1608Metric                        104.1740   -98.5280  -90.0000  top
+D5        RED                          LED_0603_1608Metric                         77.6740   -78.5030    0.0000  top
+J1        Conn_01x02_Pin               PinHeader_1x02_P2.54mm_Vertical            101.8990  -112.9030   90.0000  top
+J2        Conn_01x02_Pin               PinHeader_1x02_P2.54mm_Vertical             84.6490  -112.9030  -90.0000  top
+J3        USB_C_Receptacle_USB2.0_16P  USB_C_Receptacle_G-Switch_GT-USB-7010ASV    93.3740  -112.1030    0.0000  top
+J4        Conn_01x16_Pin               PinHeader_1x16_P2.54mm_Vertical             71.2740   -66.7830    0.0000  top
+J6        Conn_01x11_Pin               PinHeader_1x11_P2.54mm_Vertical            115.3740   -67.4030    0.0000  top
+JP1       Jumper_2_Open                PinHeader_1x02_P2.54mm_Vertical             96.7740   -86.3030   90.0000  top
+Q1        BC847                        SOT-23                                     104.7740   -94.7030    0.0000  top
+Q2        BC847                        SOT-23                                     100.5540   -92.2030  180.0000  top
+R1        10k                          R_0603_1608Metric                           80.1990   -64.7030    0.0000  top
+R2        10k                          R_0603_1608Metric                          101.4240  -105.0430    0.0000  top
+R3        10k                          R_0603_1608Metric                          100.7740   -81.4280   90.0000  top
+R5        10k                          R_0603_1608Metric                          103.2740   -84.9030   90.0000  top
+R8        5k1                          R_0603_1608Metric                           89.2440  -102.7430   90.0000  top
+R9        470                          R_0603_1608Metric                           89.8486   -82.6901  -90.0000  top
+R10       24k                          R_0603_1608Metric                           97.0740  -101.5030   90.0000  top
+R11       47k                          R_0603_1608Metric                           97.8740   -99.1030    0.0000  top
+R12       470                          R_0603_1608Metric                           92.3740   -82.7030  -90.0000  top
+R13       4k7                          R_0603_1608Metric                           93.2740   -99.5030    0.0000  top
+R14       470                          R_0603_1608Metric                          101.1740  -101.5280   90.0000  top
+R15       470                          R_0603_1608Metric                          104.1740  -101.6280   90.0000  top
+R16       470                          R_0603_1608Metric                           79.2365   -80.2130  180.0000  top
+R17       10k                          R_0603_1608Metric                          103.8840   -90.1930  -90.0000  top
+R18       10k                          R_0603_1608Metric                           97.5740   -94.0030   90.0000  top
+SW1       SW_Omron_B3FS                SW_SPST_Omron_B3FS-100xP                    78.6340  -107.4630    0.0000  top
+SW2       SW_Omron_B3FS                SW_SPST_Omron_B3FS-100xP                   108.4740  -107.2030    0.0000  top
+U1        LD1086D2M33TR                TO-263-3_TabPin2                            81.6340   -90.2530   90.0000  top
+U2        USBLC6-2SC6                  SOT-23-6                                    93.5482  -104.1655  -90.0000  top
+U3        BMI270                       BMI270                                      96.8740   -82.5030    0.0000  top
+U4        CP2104                       QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm         93.8459   -95.8530    0.0000  top
+U5        ESP32-S3-WROOM-1             ESP32-S3-WROOM-1                            93.3740   -66.1030    0.0000  top
+## End

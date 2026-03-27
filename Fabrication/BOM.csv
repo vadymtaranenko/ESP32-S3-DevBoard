@@ -1,0 +1,25 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+"C1,C7,C10,C14,C18",5,4.7u,,,,Capacitor_SMD:C_0603_1608Metric,~
+"C2,C8,C15",3,10u,,,,Capacitor_SMD:C_0603_1608Metric,~
+"C3,C5,C6,C9,C11,C13,C16,C17",8,100n,,,,Capacitor_SMD:C_0603_1608Metric,~
+"D1,D2,D3,D4,D5",5,RED,,,,LED_SMD:LED_0603_1608Metric,~
+"H1,H2,H3,H4",4,MountingHole,,Excluded from BOM,,MountingHole:MountingHole_2.2mm_M2_ISO7380,~
+"J1,J2",2,Conn_01x02_Pin,,,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~
+J3,1,USB_C_Receptacle_USB2.0_16P,,,,Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+J4,1,Conn_01x16_Pin,,,,Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical,~
+J6,1,Conn_01x11_Pin,,,,Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical,~
+JP1,1,Jumper_2_Open,,,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~
+"Q1,Q2",2,BC847,,,,Package_TO_SOT_SMD:SOT-23,http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657
+"R1,R2,R3,R5,R17,R18",6,10k,,,,Resistor_SMD:R_0603_1608Metric,~
+"R4,R6",2,4.7k,,,,Resistor_SMD:R_0603_1608Metric,~
+"R7,R8",2,5k1,,,,Resistor_SMD:R_0603_1608Metric,~
+"R9,R12,R14,R15,R16",5,470,,,,Resistor_SMD:R_0603_1608Metric,~
+R10,1,24k,,,,Resistor_SMD:R_0603_1608Metric,~
+R11,1,47k,,,,Resistor_SMD:R_0603_1608Metric,~
+R13,1,4k7,,,,Resistor_SMD:R_0603_1608Metric,~
+"SW1,SW2",2,SW_Omron_B3FS,,,,Button_Switch_SMD:SW_SPST_Omron_B3FS-100xP,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf
+U1,1,LD1086D2M33TR,,,,Package_TO_SOT_SMD:TO-263-3_TabPin2,https://www.st.com/resource/en/datasheet/ld1086.pdf
+U2,1,USBLC6-2SC6,,,,Package_TO_SOT_SMD:SOT-23-6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+U3,1,BMI270,,,,Connector_USB:BMI270,
+U4,1,CP2104,,,,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,https://www.silabs.com/documents/public/data-sheets/cp2104.pdf
+U5,1,ESP32-S3-WROOM-1,,,,RF_Module:ESP32-S3-WROOM-1,https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
